@@ -1,0 +1,26 @@
+{
+  "Baseline": [
+    0.08596165739022882,
+    0.3475
+  ],
+  "Embedding + Classifier": [
+    0.563109710176066,
+    0.6765
+  ],
+  "Embedding + Avrage(centroid)": [
+    0.46560615656370336,
+    0.5185
+  ],
+  "Task specific model": [
+    0.6989656180824042,
+    0.8405
+  ],
+  "Zero Shot Classification": [
+    0.43461158193470956,
+    0.4995
+  ],
+  "Flan-T5 prompting": [
+    0.643802949948939,
+    0.698
+  ]
+}

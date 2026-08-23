@@ -1,0 +1,16 @@
+name: text-classification-benchmark
+channels:
+  - conda-forge
+dependencies:
+  - transformers=4.41.2
+  - pandas
+  - datasets
+  - scikit-learn
+  - numpy
+  - pytorch
+  - sentence-transformers=3.0.1
+  - python
+  - ipykernel
+  - matplotlib
+  - tqdm
+prefix: /home/aryan/miniforge3/envs/text-classification-benchmark
